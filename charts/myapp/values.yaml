@@ -1,0 +1,12 @@
+replicaCount: 1
+
+image:
+  repository: falcon1996/myapp
+  tag: v1
+  pullPolicy: Always
+
+containerPort: 4000
+
+service:
+  type: ClusterIP
+  port: 4000
